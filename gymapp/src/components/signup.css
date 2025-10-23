@@ -1,0 +1,73 @@
+.signup{
+    width: 100vw;
+    height: 80vh;
+    position: relative;
+    top: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup form{
+    width: 40vw;
+    height: 50vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 0.5vw;
+    box-shadow: 5px 5px 5px black;
+}
+
+.signup form h1{
+    color: orangered;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 1px black;
+    font-weight: bold;
+}
+.signup form input{
+    width: 25vw;
+    height: 5vh;
+    border-radius: 0.3vw;
+    text-align: center;
+    font-size: 1.2vw;
+}
+
+.signup form input::placeholder{
+    font-weight: bold;
+}
+
+.signup form button{
+    width: 15vw;
+    height: 5vh;
+    background-color: orangered;
+    color: white;
+    letter-spacing: 2px;
+    font-size: 1.5vw;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 1vw;
+}
+
+.signup form button:hover{
+    background-color: orange;
+    color: black;
+}
+
+.signup form a{
+    text-decoration: none;
+}
+
+.display1{
+    display: none;
+}
+.display2{
+    display: inline;
+}
+
+.incorrect::after{
+    content: 'password did not match';
+    color: red;
+    margin-top: 2vh;
+}

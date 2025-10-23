@@ -1,0 +1,87 @@
+.registration{
+    height: 80vh;
+    position: relative;
+    top: 10vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.regis-form{
+    width: 40vw;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+}
+
+.regis-form input{
+    width: 40vw;
+    border-radius: 0.2vw;
+}
+
+.required::after{
+    content: '*';
+    color: red;
+}
+
+.nonCorrect::after{
+    content: 'Password does not match';
+}
+
+.regis-form label{
+    font-weight: bold;
+}
+
+.checkbox-container{
+    height: 3vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items:center;
+}
+
+.checkbox-container input{
+    margin-left: -19vw;
+}
+
+.checkbox-container label{
+    margin-left: -18vw;
+}
+
+.checkbox-button{
+    width: 100%;
+    margin-top: 2vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    outline: none;
+}
+
+
+.regis-btn{
+    width: 13vw;
+    height: 4vh;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 0.3vw;
+}
+
+.regis-btn:hover{
+    background-color: orange;
+    color: black;
+}
+
+.eye-btn{
+    width: 2vh;
+    height: 2vh;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: -1.5vw;
+    margin-top: 0.5vw;
+    cursor: pointer;
+}
+

@@ -1,0 +1,56 @@
+
+#nav {
+    width: 100vw;
+    height: 8vh;
+    background-color:black !important; 
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    opacity: 0.9;
+}
+
+#nav .nav-link {
+    color: white !important;
+}
+
+#nav .nav-link.active,
+#nav .nav-link:hover {
+    color: orange !important; 
+}
+.navbar-text{
+    width: 15vw;
+    height: 8vh;
+    /* background-color: antiquewhite; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.profile-ul{
+    height: 8vh;
+    list-style: none;
+}
+.btn{
+    margin-right: 2vw;
+    font-weight: bold;
+}
+
+.nav-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile{
+    width: 3vw;
+    height: 5vh;
+}
+.profile:hover{
+    background-color:white;
+    border-radius: 0.1vw;
+}
+.logo{
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+}
+ 

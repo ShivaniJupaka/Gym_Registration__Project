@@ -1,0 +1,27 @@
+.booking{
+    position: relative;
+    top: 10vh;
+}
+
+.booked{
+    width: 20vw;
+    height: 30vh;
+    background-color: white;
+    margin-left: 5vw;
+    border-radius: 0.5vw;
+    box-shadow: 3px 3px 3px black;
+}
+
+.booked h2{
+    text-align: center;
+    color: orangered;
+    text-shadow: 1px 1px 1px black;
+}
+
+.booked p{
+    text-align: center;
+    color: black;
+    margin-top: 2vh;
+    font-weight: bold;
+    font-size: 1.1vw;
+}

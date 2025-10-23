@@ -1,0 +1,65 @@
+.schedule{
+    position: relative;
+    top: 10vh;
+}
+.slots{
+    margin-top: 2vh;
+    margin-left: 5vw;
+    width: 90vw;
+    background-color: #ffffff;
+    position: relative;
+    border-radius: 1vw;
+}
+.date{
+    width: 10vw;
+    height: 4vh;
+    margin-left: 5vw;
+}
+
+.slots-day{
+    width: 90vw;
+    height: 35vh;
+    /* background-color:beige;     */
+    border-radius: 1vw;
+}
+
+.slots-ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.slots-li{
+    width: 15vw;
+    height: 23vh;
+    background-color: black;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5vw;
+    box-shadow: 2px 2px 2px gray;
+    font-weight: bold;
+}
+
+.slots-li:hover{
+    background-color: white;
+    color: black;
+}
+
+.day{
+    font-size: 3vw;
+    color: orangered;
+    text-align: center;
+    text-shadow: 2px 2px 2px black;
+    letter-spacing: 3px;
+}
+
+.members{
+    color: orange;
+}
+
+

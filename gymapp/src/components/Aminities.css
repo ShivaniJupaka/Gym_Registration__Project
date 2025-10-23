@@ -1,0 +1,39 @@
+.aminities{
+    position: relative;
+    top: 10vh;
+}
+
+.MainContainer{
+    width: 90vw;
+    background-color: white;
+    border-radius: 0.5vw;
+    margin-left: 5vw;
+}
+.imgContainer{
+    width: 90vw;
+    margin-top: 5vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    /* box-shadow: 5px 5px 5px black; */
+}
+
+.imgContainer img{
+    width: 20vw;
+    height: 30vh;
+    margin-top: 2vw;
+    border-radius: 0.5vw;
+    box-shadow: 2px 2px 2px black;
+    scale: 1;
+    transition: all 0.5s;
+}
+
+.imgContainer img:hover{
+    scale:1.1 ;
+}
+
+.imgContainer .heading{
+    color: orange;
+    text-shadow: 1px 1px 1px black;
+}

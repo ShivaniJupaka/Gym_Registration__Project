@@ -1,0 +1,21 @@
+.help{
+    position: relative;
+    top: 10vh;
+}
+
+.help h2{
+    margin-left: 1vw;
+    color: orangered;
+    text-shadow: 1px 1px 1px black;
+}
+
+.help h3{
+    margin-left: 1vw;
+    color: black;
+    text-shadow: 1px 1px 1px black;
+}
+
+.help section,p,li{
+    margin-left: 1vw;
+
+}

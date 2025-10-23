@@ -1,0 +1,70 @@
+.login{
+    width: 100vw;
+    height: 80vh;
+    position: relative;
+    top: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login form{
+    width: 40vw;
+    height: 50vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 0.5vw;
+    box-shadow: 5px 5px 5px black;
+}
+
+.login form h1{
+    color: orangered;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 1px black;
+    font-weight: bold;
+}
+.login form input{
+    width: 25vw;
+    height: 5vh;
+    border-radius: 0.3vw;
+    text-align: center;
+    font-size: 1.5vw;
+}
+
+.login form input::placeholder{
+    font-weight: bold;
+}
+
+.login form button{
+    width: 15vw;
+    height: 5vh;
+    background-color: orangered;
+    color: white;
+    letter-spacing: 2px;
+    font-size: 1.5vw;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 1vw;
+}
+
+.login form button:hover{
+    background-color: orange;
+    color: black;
+}
+
+.login form a{
+    text-decoration: none;
+}
+
+.email::after{
+    content: 'Incorrect Email';
+    color: red;
+}
+
+.password::after{
+    content: 'Incorrect password';
+    color: red;
+}

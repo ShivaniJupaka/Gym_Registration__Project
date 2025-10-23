@@ -1,0 +1,77 @@
+.classes{
+    position: relative;
+    top: 10vh;
+}
+.class-head{
+    text-align: center;
+    font-size: 2vw;
+    color: orangered;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 2px black;
+    font-weight: bold;
+}
+
+.classes-types{
+    margin-left: 5vw;
+    width: 90%;
+    height: auto;
+    background-color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.type-container1{
+    margin-top: 5vh;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.type-container1 p{
+    width: 35vw;
+    font-size: 1.2vw;
+    color: black;
+    text-align: justify;
+}
+.type-container1 p span{
+    color: orangered;
+    font-weight: bold;
+}
+.type{
+    width: 30vw;
+    height: 50vh;
+    background-color: black;
+    border-radius: 0.5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.type img{
+    width: 25vw;
+    height: 30vh;
+    border-radius: 0.2vw;
+}
+.type h3{
+    text-align: center;
+    color: orange;
+    text-shadow: 1px 1px 1px  black;
+}
+.join-btn{
+    width: 10vw;
+    height: 4vh;
+    background-color: orangered;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+    text-shadow: 1px 1px 1px black;
+    border-radius: 0.3vw;
+}
+.join-btn:hover{
+    background-color: orange;
+    color: white;
+}

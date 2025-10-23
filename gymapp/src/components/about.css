@@ -1,0 +1,18 @@
+#about{
+    position:relative;
+    top: 8vh;
+}
+
+#about h2{
+    color: orangered;
+    text-shadow: 1px 1px 1px black;
+}
+#about p{
+    width: 90vw;
+    text-align: justify;
+}
+#foot{
+    width: 100%;
+    position: absolute;
+    bottom: 0px;
+}
